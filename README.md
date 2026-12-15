@@ -10,12 +10,6 @@ Many women are left undiagnosed, and are left to deal with this hazardous condit
 
 **Proposed Solution :** Interactive educational overview of PMOS (Poly Metabolic Ovarian Syndrome), clinical factor explorer, model insights, and ML risk estimator.
 - Before diagnosing a issue it's important that we understand what our body is going through Understand pmos is a interactive webapp that explains the condition in simple words, state its major sysmptoms and major risk indicators.Explore clinical factors and provide an educational (non-clinical) ML risk indicator.
-
-## Challenge Track
-
-Women's Health & Wellness
-
-
 ## Overview & Project Structure
 
 An interactive Streamlit web applicationto educate users on **PMOS (Polyendocrine Metabolic Ovarian Syndrome)**, explore clinical factors and feature distributions, inspect `RandomForestClassifier` evaluation and permutation importance, and provide an educational (non-clinical) ML risk indicator.
@@ -44,6 +38,7 @@ Khadija Faisal
 
 - **Email:** *khadijafaysal444@gmail.com*
 - **GitHub:** *https://github.com/khadijja1*
+- **linkedin:** *https://linkedin.com/in/khadijjafaisal*
 
 ---
 

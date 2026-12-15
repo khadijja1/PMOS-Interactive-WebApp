@@ -226,7 +226,7 @@ def render_landing_page(df: pd.DataFrame) -> None:
     with col_vis1:
         show_notebook_image(
             "histograms.png",
-            "Histogram of Features (from Pmos_diagnosis.ipynb)",
+            "Histogram of Features",
         )
 
     st.divider()
@@ -253,7 +253,7 @@ def render_landing_page(df: pd.DataFrame) -> None:
     with col_vis2:
         show_notebook_image(
             "bmi_kde.png",
-            "BMI Distribution by PMOS / PCOS Status (from Pmos_diagnosis.ipynb)",
+            "BMI Distribution by PMOS / PCOS Status",
         )
 
     st.markdown("#### Symptom & Marker Distributions by PMOS Status")
@@ -303,7 +303,7 @@ def render_landing_page(df: pd.DataFrame) -> None:
     with col_vis3:
         show_notebook_image(
             "corr_heatmap.png",
-            "Correlation Heatmap with PMOS_Diagnosis (from Pmos_diagnosis.ipynb)",
+            "Correlation Heatmap with PMOS_Diagnosis",
         )
 
     st.info(
